@@ -1,0 +1,15 @@
+FEATURE STATUS
+Included:
+- AREE V3 HTML UI copied into www/index.html
+- Capacitor 7 Android wrapper configuration
+- Android package ID com.aree.personal
+- User-supplied logo included as www/assets/aree-logo.png
+- GitHub Actions workflow for generating Android project and building debug APK
+
+Not yet implemented:
+- Native reminder scheduling wired to settings
+- Encrypted gallery and biometric lock
+- Background playback service / lock-screen controls
+- Google Drive OAuth and backup
+- Native database migration
+- Release signing and physical-device verification

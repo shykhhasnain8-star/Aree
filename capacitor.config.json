@@ -1,0 +1,17 @@
+{
+  "appId": "com.aree.personal",
+  "appName": "AREE",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1800,
+      "backgroundColor": "#F7FBFF",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "style": "LIGHT",
+      "backgroundColor": "#F7FBFF"
+    }
+  }
+}

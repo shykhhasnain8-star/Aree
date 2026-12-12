@@ -1,0 +1,1 @@
+const fs=require('fs'); const path=require('path'); if(!fs.existsSync(path.join(__dirname,'../www/index.html'))) throw new Error('www/index.html missing'); console.log('AREE web assets ready');
