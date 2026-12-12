@@ -29,6 +29,22 @@ jobs:
       - name: Install dependencies
         run: npm install
 
+      - name: Prepare web assets
+        run: |
+          mkdir -p www/assets
+          cp index.html www/index.html
+          cp assets/icon.png www/assets/aree-logo.png
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path("www/index.html")
+          s = p.read_text()
+          s = s.replace(
+              '<div class="logo">AREE</div>',
+              '<img src="assets/aree-logo.png" alt="AREE logo" style="width:92px;height:92px;object-fit:contain;margin:0 auto 18px;border-radius:22px"><div class="logo">AREE</div>'
+          )
+          p.write_text(s)
+          PY
+
       - name: Generate Android project
         run: npx cap add android
 
@@ -43,5 +59,4 @@ jobs:
         with:
           name: AREE-debug-APK
           path: android/app/build/outputs/apk/debug/app-debug.apk
-
-        
+          
