@@ -1,0 +1,1 @@
+Place your square app icon image here as icon.png. The launcher icon can be wired into Android resources when the image is supplied.

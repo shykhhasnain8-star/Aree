@@ -1,0 +1,6 @@
+{
+  "appId": "com.hasnain.areesha",
+  "appName": "Areesha",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
